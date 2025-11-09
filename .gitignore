@@ -1,0 +1,11 @@
+# Ignore virtual environment
+venv/
+
+# Ignore temporary and system files
+__pycache__/
+.DS_Store
+
+# Ignore zip archives and dataset folders
+*.zip
+archive*/
+House Price India.csv/
